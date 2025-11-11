@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <style>
+    .album-miniatura {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      margin: 10px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .album-miniatura:hover {
+      transform: scale(1.05);
+    }
+
+    .foto-album {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .full-album {
+      display: none;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+ <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg custom-navbar fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-white" href="#">💖 MiWeb</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="inicio.html" target="_blank"> Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="galeria.html" target="_blank"> Galería</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="diario.html" target="_blank"> Mi Diario</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<body class="container mt-5 text-center">
+
+  <h1 class="text-primary">Album</h1>
+
+  <!-- Portadas de los álbumes -->
+  <div class="d-flex justify-content-center flex-wrap">
+    <div>
+      <img src="../imgs/Family.jpg" alt="Familia" class="album-miniatura rounded shadow" data-album="familia">
+      <p class="text-center">Familia</p>
+    </div>
+
+    <div>
+      <img src="../imgs/A.JPG" alt="Amigos" class="album-miniatura rounded shadow" data-album="amigos">
+      <p class="text-center">Amigos</p>
+    </div>
+
+    <div>
+      <img src="../imgs/L.jpg" alt="Lugares" class="album-miniatura rounded shadow" data-album="lugares">
+      <p class="text-center">Lugares</p>
+    </div>
+
+    <div>
+      <img src="../imgs/K.jpg" alt="Comida" class="album-miniatura rounded shadow" data-album="comida">
+      <p class="text-center">Comida</p>
+    </div>
+  </div>
+
+  <!-- Álbum Familia -->
+  <div class="full-album" id="familia">
+    <h2 class="text-center mb-4" 
+      style="font-family: 'Poppins', sans-serif;
+             font-weight: 700;
+             color: #3cc8e7;
+             text-shadow: 1px 1px 4px rgba(0,0,0,0.2);">
+    Momentos con mi familia
+  </h2>
+    <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3">
+      <div class="col"><img src="../imgs/1.jpg" class="foto-album" alt="Hermano"></div>
+      <div class="col"><img src="../imgs/2.jpg" class="foto-album" alt="Familia"></div>
+      <div class="col"><img src="../imgs/3.jpg" class="foto-album" alt="Familia 2"></div>
+      <div class="col"><img src="../imgs/4.jpg" class="foto-album" alt="Familia 3"></div>
+      <div class="col"><img src="../imgs/5.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/6.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/7.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/8.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/9.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/10.JPG" class="foto-album" alt="Familia 4"></div>
+  </div>
+
+  <!-- Álbum Amigos -->
+<div class="full-album" id="amigos">
+  <h2 class="text-center mb-4"
+      style="font-family: 'Poppins', sans-serif;
+             font-weight: 700;
+             color: #e73ce1;
+             text-shadow: 1px 1px 4px rgba(0,0,0,0.2);">
+    Momentos con mis amigos
+  </h2>
+  <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3">
+      <div class="col"><img src="../imgs/B.jpg" class="foto-album" alt="Hermano"></div>
+      <div class="col"><img src="../imgs/C.jpg" class="foto-album" alt="Familia"></div>
+      <div class="col"><img src="../imgs/D.jpg" class="foto-album" alt="Familia 2"></div>
+      <div class="col"><img src="../imgs/E.jpeg" class="foto-album" alt="Familia 3"></div>
+      <div class="col"><img src="../imgs/F.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/G.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/H.jpeg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/I.jpeg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/O.jpeg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/K.jpg" class="foto-album" alt="Familia 4"></div>
+  </div>
+  <!-- Álbum Lugares -->
+  <div class="full-album" id="lugares"
+      <h2 class="text-center mb-4"
+      style="font-family: 'Poppins', sans-serif;
+             font-weight: 700;
+             color: #e73c3c;
+             text-shadow: 1px 1px 4px rgba(0,0,0,0.2);">
+    Momentos con mis amigos
+  </h2>
+  <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3">
+      <div class="col"><img src="../imgs/p1.JPG" class="foto-album" alt="Hermano"></div>
+      <div class="col"><img src="../imgs/p2.JPG" class="foto-album" alt="Familia"></div>
+      <div class="col"><img src="../imgs/p3.jpg" class="foto-album" alt="Familia 2"></div>
+      <div class="col"><img src="../imgs/p4.JPG" class="foto-album" alt="Familia 3"></div>
+      <div class="col"><img src="../imgs/p5.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/p6.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/p7.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/p8.JPG" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/p9.jpg" class="foto-album" alt="Familia 4"></div>
+      <div class="col"><img src="../imgs/p10.jpg" class="foto-album" alt="Familia 4"></div>
+  </div>
+
+<!-- Comida -->
+<div class="full-album" id="comida">
+  <h2 class="text-center mb-4" 
+      style="font-family: 'Poppins', sans-serif;
+             font-weight: 700;
+             color: #e79d3c;
+             text-shadow: 1px 1px 4px rgba(0,0,0,0.2);">
+  
+  </h2>
+  <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3">
+      <div class="col"><img src="../imgs/C1.jpg" class="foto-album" alt="Lugar 1"></div>
+      <div class="col"><img src="../imgs/C2.jpg" class="foto-album" alt="Lugar 2"></div>
+      <div class="col"><img src="../imgs/C3.jpg" class="foto-album" alt="Lugar 3"></div>
+      <div class="col"><img src="../imgs/C4.jpg" class="foto-album" alt="Lugar 4"></div>
+      <div class="col"><img src="../imgs/C5.jpg" class="foto-album" alt="Lugar 5"></div>
+      <div class="col"><img src="../imgs/C6.jpg" class="foto-album" alt="Lugar 5"></div>
+      <div class="col"><img src="../imgs/C7.jpg" class="foto-album" alt="Lugar 5"></div>
+      <div class="col"><img src="../imgs/C8.jpg" class="foto-album" alt="Lugar 5"></div>
+      <div class="col"><img src="../imgs/C9.jpg" class="foto-album" alt="Lugar 5"></div>
+      <div class="col"><img src="../imgs/C10.jpg" class="foto-album" alt="Lugar 5"></div>
+    </div>
+  </div>
+
+<style>
+  /* Asegura que todas las imágenes sean iguales */
+  .foto-album {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+  }
+  .foto-album:hover {
+    transform: scale(1.05);
+  }
+
+  /* Ajusta la visualización en móviles */
+  @media (max-width: 576px) {
+    .foto-album {
+      height: 120px;
+    }
+  }
+</style>
+  <script>
+    // Mostrar solo el álbum seleccionado
+    const portadas = document.querySelectorAll('.album-miniatura');
+    const albums = document.querySelectorAll('.full-album');
+
+    portadas.forEach(portada => {
+      portada.addEventListener('click', () => {
+        const albumId = portada.getAttribute('data-album');
+
+        // Ocultar todos los álbumes
+        albums.forEach(a => a.style.display = 'none');
+
+        // Mostrar el álbum correspondiente
+        const albumSeleccionado = document.getElementById(albumId);
+        albumSeleccionado.style.display = 'block';
+        albumSeleccionado.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+</html>
+

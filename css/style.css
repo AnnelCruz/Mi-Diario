@@ -1,0 +1,38 @@
+/* NAVBAR ADOLESCENTE CON COLOR Y BRILLO */
+.custom-navbar {
+  background: linear-gradient(90deg, #ff4dd2, #b84dff, #7b00ff);
+  font-family: 'Poppins', sans-serif;
+  padding: 0.8rem 1rem;
+}
+
+.custom-navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  margin-left: 1rem;
+  transition: all 0.3s ease;
+  font-size: 1.05rem;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ffe6f9 !important;
+  text-shadow: 0 0 8px white, 0 0 12px #ffb3f9;
+  transform: scale(1.1);
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-size: 1.4rem;
+  text-shadow: 0 0 6px #ffd6ff;
+}
+
+.shadow {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Ajuste para el botón del menú móvil */
+.navbar-toggler {
+  border: none;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
